@@ -1,20 +1,69 @@
-<!DOCTYPE HTML>
-<head>
-  <title>Versions - apdOS</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#292b2d">
+    <title>Versions — apdOS</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main class="desktop">
+      <section class="window versions-window" aria-labelledby="window-title">
+        <header class="window-titlebar">
+          <div class="window-controls" aria-hidden="true">
+            <span class="window-control close"></span>
+            <span class="window-control minimize"></span>
+            <span class="window-control maximize"></span>
+          </div>
+          <h1 id="window-title">apdOS - Versions</h1>
+          <span class="window-menu-dots" aria-hidden="true">⋮</span>
+        </header>
 
-<body>
-  <table>
-    <tr>
-      <th>Version name</th>
-      <th>Release date</th>
-      <th>EOS</th>
-    </tr>
-    <tr>
-      <td>01 "Pixel"</td>
-      <td>Coming 11/12/2026</td>
-      <td>April 30, 2029</td>
-    </tr>
-  </table>
-</body>
+        <div class="window-content">
+          <div class="welcome-brand">
+            <img class="brand-mark" src="../apdOS-Logo.png" alt="apdOS logo">
+            <div>
+              <p class="eyebrow">Release archive</p>
+              <h2>Versions</h2>
+            </div>
+          </div>
+          <p class="intro">Explore apdOS releases and their support timelines.</p>
+
+          <div class="versions-table-wrap">
+            <table class="versions-table">
+              <thead>
+                <tr>
+                  <th scope="col">Version</th>
+                  <th scope="col">Release date</th>
+                  <th scope="col">End of support</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>apdOS 01</strong> “Pixel”</td>
+                  <td>11/12/2026</td>
+                  <td>April 30, 2029</td>
+                  <td><span class="version-tag">Released</span></td>
+                </tr>
+                <tr>
+                  <td><strong>apdOS 27</strong> “Aqua”</td>
+                  <td>January 2027</td>
+                  <td>2031</td>
+                  <td><span class="version-tag">Upcoming</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <a class="back-link" href="../"><span aria-hidden="true">←</span> Back to welcome</a>
+        </div>
+        <footer class="window-status">
+          <span><i class="status-dot"></i> Release information</span>
+          <span>apdOS project</span>
+        </footer>
+      </section>
+    </main>
+
+  </body>
+</html>
